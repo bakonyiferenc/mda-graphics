@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-labelledby="title desc">
+  <title id="title">Arduino Mega 2560 MDA single-header wiring</title>
+  <desc id="desc">D13 connects to DE-9 contact 7, D12 to contact 6, D11 to contact 9, D9 to contact 8. Ground connects to contacts 1 and 2. Three normally open switches connect D8, D20 and D21 to ground. AREF, D10 and DE-9 contacts 3, 4 and 5 are unconnected. The female connector inset is viewed from the mating face.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #172534; }
+    .main { font-weight: 700; font-size: 24px; }
+    .heading { font-weight: 700; font-size: 17px; }
+    .pin { font-size: 14px; font-weight: 700; }
+    .small { font-size: 12px; }
+    .label { font-size: 13px; font-weight: 600; }
+    .muted { fill: #536477; }
+    .wire { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <rect width="1000" height="660" rx="8" fill="#ffffff"/>
+  <text x="28" y="34" class="main">MDA · Arduino Mega 2560 wiring</text>
+  <text x="28" y="56" class="small muted">Single 10-pin digital header · 5 V TTL interface</text>
+  <rect x="28" y="78" width="264" height="537" rx="8" fill="#eaf4f5" stroke="#1c6673" stroke-width="1.5"/>
+  <text x="46" y="102" class="heading">Arduino Mega 2560</text>
+  <text x="46" y="606" class="small muted">Header order: SCL → D8</text>
+  <g><rect x="43" y="110" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="130" class="pin">D21 / SCL</text><text x="261" y="129" text-anchor="end" class="small muted">PD0</text><circle cx="292" cy="125" r="5" fill="#ffffff" stroke="#800080" stroke-width="2"/></g>
+<g><rect x="43" y="160" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="180" class="pin">D20 / SDA</text><text x="261" y="179" text-anchor="end" class="small muted">PD1</text><circle cx="292" cy="175" r="5" fill="#ffffff" stroke="#800080" stroke-width="2"/></g>
+<g><rect x="43" y="210" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="230" class="pin">AREF</text><text x="261" y="229" text-anchor="end" class="small muted"></text><circle cx="292" cy="225" r="5" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/></g>
+<g><rect x="43" y="260" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="280" class="pin">GND</text><text x="261" y="279" text-anchor="end" class="small muted"></text><circle cx="292" cy="275" r="5" fill="#ffffff" stroke="#000000" stroke-width="2"/></g>
+<g><rect x="43" y="310" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="330" class="pin">D13</text><text x="261" y="329" text-anchor="end" class="small muted">PB7</text><circle cx="292" cy="325" r="5" fill="#ffffff" stroke="#008000" stroke-width="2"/></g>
+<g><rect x="43" y="360" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="380" class="pin">D12</text><text x="261" y="379" text-anchor="end" class="small muted">PB6</text><circle cx="292" cy="375" r="5" fill="#ffffff" stroke="#0000FF" stroke-width="2"/></g>
+<g><rect x="43" y="410" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="430" class="pin">D11</text><text x="261" y="429" text-anchor="end" class="small muted">PB5 · OC1A</text><circle cx="292" cy="425" r="5" fill="#ffffff" stroke="#FFA500" stroke-width="2"/></g>
+<g><rect x="43" y="460" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="480" class="pin">D10</text><text x="261" y="479" text-anchor="end" class="small muted">PB4</text><circle cx="292" cy="475" r="5" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/></g>
+<g><rect x="43" y="510" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="530" class="pin">D9</text><text x="261" y="529" text-anchor="end" class="small muted">PH6 · OC2B</text><circle cx="292" cy="525" r="5" fill="#FFFF00" stroke="#000000" stroke-width="2"/></g>
+<g><rect x="43" y="560" width="231" height="30" rx="4" fill="#ffffff" stroke="#d3e2e5"/><text x="51" y="580" class="pin">D8</text><text x="261" y="579" text-anchor="end" class="small muted">PH5</text><circle cx="292" cy="575" r="5" fill="#ffffff" stroke="#800080" stroke-width="2"/></g>
+  <text x="306" y="229" class="small muted">NC</text>
+  <text x="306" y="479" class="small muted">NC</text>
+  <!-- All switch grounds share Arduino GND. Each symbol is the same net. -->
+  <g stroke="#800080" class="wire"><path d="M297 125 H414 M458 125 H509"/><circle cx="418" cy="125" r="4" fill="white"/><circle cx="454" cy="125" r="4" fill="white"/><path d="M418 125 L449 109"/><path d="M509 125 H522 M522 115 V135 M528 119 V131 M534 122 V128" stroke="#000000"/></g><text x="437" y="147" text-anchor="middle" class="label">SW3 · bit 2</text><text x="544" y="129" class="small muted">GND</text>
+<g stroke="#800080" class="wire"><path d="M297 175 H414 M458 175 H509"/><circle cx="418" cy="175" r="4" fill="white"/><circle cx="454" cy="175" r="4" fill="white"/><path d="M418 175 L449 159"/><path d="M509 175 H522 M522 165 V185 M528 169 V181 M534 172 V178" stroke="#000000"/></g><text x="437" y="197" text-anchor="middle" class="label">SW2 · bit 1</text><text x="544" y="179" class="small muted">GND</text>
+<g stroke="#800080" class="wire"><path d="M297 575 H414 M458 575 H509"/><circle cx="418" cy="575" r="4" fill="white"/><circle cx="454" cy="575" r="4" fill="white"/><path d="M418 575 L449 559"/><path d="M509 575 H522 M522 565 V585 M528 569 V581 M534 572 V578" stroke="#000000"/></g><text x="437" y="597" text-anchor="middle" class="label">SW1 · bit 0</text><text x="544" y="579" class="small muted">GND</text>
+  <text x="330" y="215" class="small muted">INPUT_PULLUP · close switch to select bit</text>
+  <!-- Connector mating face inset -->
+  <rect x="679" y="78" width="293" height="145" rx="8" fill="#f3f5f7" stroke="#cbd5e1"/>
+  <text x="825.5" y="101" class="heading" text-anchor="middle">DE-9 female</text>
+  <path d="M719 114 H932 L916 183 H735 Z" fill="#fff" stroke="#5d6877" stroke-width="2"/>
+  <g><circle cx="755" cy="136" r="10" fill="#94a3b8" stroke="#ffffff"/><text x="755" y="140.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">5</text></g>
+<g><circle cx="790" cy="136" r="10" fill="#94a3b8" stroke="#ffffff"/><text x="790" y="140.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">4</text></g>
+<g><circle cx="825" cy="136" r="10" fill="#94a3b8" stroke="#ffffff"/><text x="825" y="140.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">3</text></g>
+<g><circle cx="860" cy="136" r="10" fill="#000000" stroke="#ffffff"/><text x="860" y="140.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">2</text></g>
+<g><circle cx="895" cy="136" r="10" fill="#000000" stroke="#ffffff"/><text x="895" y="140.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">1</text></g>
+  <g><circle cx="772.5" cy="162" r="10" fill="#FFA500" stroke="#ffffff"/><text x="772.5" y="166.5" font-size="12" font-weight="700" style="fill:#000000" text-anchor="middle">9</text></g>
+<g><circle cx="807.5" cy="162" r="10" fill="#FFFF00" stroke="#000000"/><text x="807.5" y="166.5" font-size="12" font-weight="700" style="fill:#000000" text-anchor="middle">8</text></g>
+<g><circle cx="842.5" cy="162" r="10" fill="#008000" stroke="#ffffff"/><text x="842.5" y="166.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">7</text></g>
+<g><circle cx="877.5" cy="162" r="10" fill="#0000FF" stroke="#ffffff"/><text x="877.5" y="166.5" font-size="12" font-weight="700" style="fill:white" text-anchor="middle">6</text></g>
+  <text x="825.5" y="204" class="small muted" text-anchor="middle">Mating face (not solder side)</text>
+  <!-- Video connector numbered terminal block -->
+  <rect x="679" y="233" width="293" height="382" rx="8" fill="#f3f5f7" stroke="#5d6877" stroke-width="1.5"/>
+  <text x="699" y="248" font-size="12" class="muted">Socket contact assignments</text>
+  <g class="wire" stroke="#000000"><path d="M297 275 H628 V265 H674 M628 275 V292 H674"/><circle cx="628" cy="275" r="3.7" fill="#000000"/></g>
+  <path d="M297 325 H674" class="wire" stroke="#008000"/><text x="482" y="316" text-anchor="middle" class="label" style="fill:#008000">VIDEO</text>
+<path d="M297 375 H674" class="wire" stroke="#0000FF"/><text x="482" y="366" text-anchor="middle" class="label" style="fill:#0000FF">INTENSITY</text>
+<path d="M297 425 H674" class="wire" stroke="#FFA500"/><text x="482" y="416" text-anchor="middle" class="label" style="fill:#000000">VSYNC</text>
+<path d="M297 525 H674" fill="none" stroke="#000000" stroke-width="4.3" stroke-linecap="round"/><path d="M297 525 H674" class="wire" stroke="#FFFF00"/><text x="482" y="516" text-anchor="middle" class="label" style="fill:#000000">HSYNC</text>
+  <circle cx="679" cy="265" r="5" fill="white" stroke="#000000" stroke-width="2"/><rect x="700" y="254" width="28" height="22" rx="4" fill="#000000"/><text x="714" y="270" font-size="14" font-weight="700" style="fill:white" text-anchor="middle">1</text><text x="742" y="270" class="pin">GND</text>
+<circle cx="679" cy="292" r="5" fill="white" stroke="#000000" stroke-width="2"/><rect x="700" y="281" width="28" height="22" rx="4" fill="#000000"/><text x="714" y="297" font-size="14" font-weight="700" style="fill:white" text-anchor="middle">2</text><text x="742" y="297" class="pin">GND</text>
+<circle cx="679" cy="325" r="5" fill="white" stroke="#008000" stroke-width="2"/><rect x="700" y="314" width="28" height="22" rx="4" fill="#008000"/><text x="714" y="330" font-size="14" font-weight="700" style="fill:white" text-anchor="middle">7</text><text x="742" y="330" class="pin">VIDEO (+)</text>
+<circle cx="679" cy="375" r="5" fill="white" stroke="#0000FF" stroke-width="2"/><rect x="700" y="364" width="28" height="22" rx="4" fill="#0000FF"/><text x="714" y="380" font-size="14" font-weight="700" style="fill:white" text-anchor="middle">6</text><text x="742" y="380" class="pin">INTENSITY (+)</text>
+<circle cx="679" cy="425" r="5" fill="white" stroke="#FFA500" stroke-width="2"/><rect x="700" y="414" width="28" height="22" rx="4" fill="#FFA500"/><text x="714" y="430" font-size="14" font-weight="700" style="fill:#000000" text-anchor="middle">9</text><text x="742" y="430" class="pin">VSYNC (−)</text>
+<circle cx="679" cy="525" r="5" fill="#FFFF00" stroke="#000000" stroke-width="2"/><rect x="700" y="514" width="28" height="22" rx="4" fill="#FFFF00" stroke="#000000"/><text x="714" y="530" font-size="14" font-weight="700" style="fill:#000000" text-anchor="middle">8</text><text x="742" y="530" class="pin">HSYNC (+)</text>
+  <text x="700" y="565" class="pin">3, 4, 5 — NC</text>
+  <text x="700" y="587" class="small muted">No power connection to monitor</text>
+  <text x="28" y="640" class="small muted">All GND symbols are connected to the Arduino GND pin. NC = leave unconnected.</text>
+</svg>

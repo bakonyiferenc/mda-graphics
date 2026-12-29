@@ -1,0 +1,4 @@
+.pio
+.vscode
+tests/avr/out
+__pycache__
